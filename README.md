@@ -101,6 +101,7 @@ Project | Policy link | AI/LLMs allowed? | Disclosure required? | Policy include
 [Inochi2D](https://inochi2d.com) | [On Generative AI](https://github.com/Inochi2D/inochi2d/blob/main/CONTRIBUTING.md#on-generative-ai) | No | - | - | - | -
 [Iocaine](https://iocaine.madhouse-project.org) | [Contributing to the project](https://git.madhouse-project.org/iocaine/iocaine/src/branch/main/CONTRIBUTING.md) | No | - | - | - | -
 [IREE (Intermediate Representation Execution Environment)](https://iree.dev/) | [AI tool use](https://iree.dev/developers/general/contributing/#ai-tool-use) | Yes | Yes | Yes | Yes | Use "Assisted-by:" or "Co-authored-by:"
+[Iris](https://github.com/SciTools/iris) | [`AI_POLICY.md`](https://github.com/SciTools/iris/blob/main/AI_POLICY.md) | Yes | Yes | Yes | No | 
 [Jellyfin](https://jellyfin.org/) | [Jellyfin LLM/"AI" Development Policy](https://jellyfin.org/docs/general/contributing/llm-policies/) | Yes | No | No | Yes |
 [Joomla](https://www.joomla.org/) | [Generative AI policy](https://developer.joomla.org/generative-ai-policy.html) | Yes | Yes | Yes | Yes |
 [Jqwik](https://jqwik.net) | [Contributing](https://github.com/jqwik-team/jqwik/blob/main/CONTRIBUTING.md) | No | - | Yes | - | -
