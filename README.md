@@ -229,7 +229,6 @@ Project | Policy link | AI/LLMs allowed? | Disclosure required? | Policy include
 
 - [Agda](https://wiki.portal.chalmers.se/agda/pmwiki.php): [Blanket ban on LLM-generated contributions#8456](https://github.com/agda/agda/pull/8456)
 - [Blender](https://www.blender.org/): [AI Contributions Policy](https://devtalk.blender.org/t/ai-contributions-policy/44202)
-- [Debian](https://www.debian.org/): [General resolution: LLM usage in Debian: First call for votes](https://lwn.net/ml/all/an-mRkddZVaNW3CT%40roeckx.be/) ([Summary of discussions on lwn.net](https://lwn.net/SubscriberLink/1087134/50d04bd7ce4699ec/))
 - [FreeBSD](https://www.freebsd.org/): [Policy on generative AI created code and documentation](https://www.freebsd.org/status/report-2025-04-2025-06/core/)
 - [GCC](https://gcc.gnu.org/): [Working Group for GCC AI Policy](https://gcc.gnu.org/wiki/working-group-ai-policy)
 - [Inkscape - Policy Discussion: Generative AI](https://gitlab.com/inkscape/inkscape-board/-/work_items/5)
