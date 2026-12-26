@@ -50,6 +50,7 @@ Project | Policy link | AI/LLMs allowed? | Disclosure required? | Policy include
 [CloudNativePG](https://cloudnative-pg.io/) | [AI Policy](https://github.com/cloudnative-pg/governance/blob/main/AI_POLICY.md) | Yes | Yes | Yes | Yes |
 [conda](https://github.com/conda/conda) | [Generative AI policy](https://docs.conda.io/projects/conda/en/latest/dev-guide/contributing.html#generative-ai) | Yes | No | Yes | Yes |
 [CPython](https://github.com/python/cpython) | [Generative AI policy](https://devguide.python.org/getting-started/generative-ai/) | Yes | No | No | Yes | "Disclosure of the use of AI tools in the PR description is appreciated, while not required."
+[Cucumber](https://cucumber.io/) | [AI Usage](https://github.com/cucumber/.github/blob/main/CONTRIBUTING.md#ai-usage) | Yes | Yes | No | Yes | No AI in issues, pull request descriptions or discussions
 [CuPy](https://cupy.dev) | [AI Policies](https://docs.cupy.dev/en/stable/contribution.html#ai-policies) | Yes | No | No | Yes |
 [curl](https://curl.se/) | [On AI Use in CURL](https://curl.se/dev/contribute.html#on-ai-use-in-curl) | Yes | Yes | Yes | Yes | "The golden rule is that a contribution should be worth more to the project than the time it takes to review it, which is usually not the case if large parts of your PR were written by LLMs."
 [DataJourneyHQ](https://datajourneyhq.com/) | [AI aware checklist](https://github.com/DataJourneyHQ/DataJourney/wiki/Contribution-Guidelines-(AI%E2%80%90Aware)) | Yes | Yes | No | - |
@@ -86,6 +87,7 @@ Project | Policy link | AI/LLMs allowed? | Disclosure required? | Policy include
 [GNOME Extensions](https://gjs.guide/extensions/development/creating.html)| [Review Guidelines](https://gjs.guide/extensions/review-guidelines/review-guidelines.html#extensions-must-not-be-ai-generated) | Yes | - | - | Yes | "While it is not prohibited to use AI as a learning aid or a development tool (i.e. code completions), extension developers should be able to justify and explain the code they submit, within reason."
 [GNOME Loupe](https://welcome.gnome.org/app/Loupe/) | [Use of Generative AI](https://gitlab.gnome.org/GNOME/loupe/-/blob/main/CONTRIBUTING.md?ref_type=heads#use-of-generative-ai) | No | - | - | - |
 [GNU Binutils](https://sourceware.org/binutils/) | [LLM Generated Content](https://sourceware.org/binutils/wiki/LLM_Generated_Content) | No | - | - | - | - |
+[Go](https://go.dev/) | [Go Contributions in the LLM Era](https://go.dev/blog/llm-era#expectations-for-go-contributors) | Yes | No | No | Yes | "AI tools must not be listed as co-authors."
 [Godot Engine](https://godotengine.org) | [AI-assisted contributions](https://contributing.godotengine.org/en/latest/pull_requests/pull_request_guidelines.html#ai-assisted-contributions) | No | - | - | - | [Godot Foundation Announcement](https://godotengine.org/article/contribution-policy-2026/) | Trivial uses of LLM are not prohibited
 [goose](https://github.com/aaif-goose/goose) | [Responsible AI tips](https://github.com/aaif-goose/goose/blob/main/CONTRIBUTING.md#quick-responsible-ai-tips) | Yes | No | No | Yes | [AGENTS.md file](https://github.com/aaif-goose/goose/blob/main/AGENTS.md)
 [GoToSocial](https://gotosocial.org/) | [Code of Conduct](https://codeberg.org/superseriousbusiness/gotosocial/src/branch/main/CODE_OF_CONDUCT.md) | No | - | - | - | - |
@@ -105,6 +107,7 @@ Project | Policy link | AI/LLMs allowed? | Disclosure required? | Policy include
 [Joomla](https://www.joomla.org/) | [Generative AI policy](https://developer.joomla.org/generative-ai-policy.html) | Yes | Yes | Yes | Yes |
 [Jqwik](https://jqwik.net) | [Contributing](https://github.com/jqwik-team/jqwik/blob/main/CONTRIBUTING.md) | No | - | Yes | - | -
 [jsoup](https://jsoup.org) | [Use of AI](https://github.com/jhy/jsoup/blob/master/.github/CONTRIBUTING.md#use-of-ai) | No | - | - | - | -
+[JUnit](https://junit.org/) | [AI Usage](https://github.com/junit-team/junit-framework/blob/main/CONTRIBUTING.md#ai-usage) | Yes | Yes | Yes | Yes | No AI in issues, pull request descriptions, comments or discussions; no AI tool as co-author
 [Kornia](https://github.com/kornia/kornia/tree/main) | [AI_POLICY.md](https://github.com/kornia/kornia/blob/main/AI_POLICY.md) | Yes | Yes | No | Yes | Use "AI-generated/AI-assisted/No AI" labels
 [Krita](https://krita.org) | [AI Moratorium](https://invent.kde.org/graphics/krita#user-content-ai-moratorium) | No | - | - | - | [maintainer statement](https://krita-artists.org/t/policy-on-llm-code/178248/12), to be reviewed in October 2026
 [Kubernetes](https://kubernetes.io/) | [AI Guidance](https://www.kubernetes.dev/docs/guide/pull-requests/#ai-guidance) | Yes | Yes | No | Yes | "Assisted-by:", "Co-developed-by:" not allowed
@@ -249,6 +252,7 @@ Project | Policy link | AI/LLMs allowed? | Disclosure required? | Policy include
 - [Anna Liberty's LLM Statement](https://gracefulliberty.com/llms/) - Example and template of a personal statement on LLM usage in comparison to a project policy
 - [contribpolicy: CLI that finds a repository's AI-contribution rules (CONTRIBUTING, AGENTS.md, linked policy files, org-level policies such as Kubernetes and Tekton), quotes the line each rule came from, and lints a draft PR against them](https://github.com/pujitha24/contribpolicy)
 - [ai-contribution-check: GitHub Action that checks pull requests against a project's AI policy file (disclosure, Assisted-by and AI co-author trailers, DCO, signed commits, issue labels)](https://github.com/pujitha24/ai-contribution-check)
+- [Commit Check: GitHub Action, pre-commit hook and CLI that check commits and pull request descriptions against a project's AI policy (forbid or disclose AI attribution, no AI co-author or sign-off)](https://commit-check.com/guides/policies/)
 
 ## Acknowledgements
 
