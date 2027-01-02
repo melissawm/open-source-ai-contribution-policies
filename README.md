@@ -158,7 +158,7 @@ Project | Policy link | AI/LLMs allowed? | Disclosure required? | Policy include
 [PyTorch](https://pytorch.org/) | [AI-Assisted Development](https://github.com/pytorch/pytorch/blob/main/CONTRIBUTING.md#ai-assisted-development) | Yes | No | No | Yes |
 [PyVista](https://pyvista.org) | [Generative AI](https://github.com/pyvista/pyvista/blob/main/CONTRIBUTING.rst#generative-ai) | Yes | No | No | Yes | Follows CPython's policy.
 [QEMU](https://www.qemu.org) | [Use of AI-generated content](https://www.qemu.org/docs/master/devel/code-provenance.html#use-of-ai-generated-content) | No | - | - | - | - |
-[QGIS](https://qgis.org/) | [QGIS Enhancement: AI tool use policy](https://github.com/qgis/QGIS-Enhancement-Proposals/blob/master/qep-408-ai-tool-policy.md) | Yes | Yes | Yes | Yes | Use "Assisted-by:" or "Generated-by:" labels.
+[QGIS](https://qgis.org/) | [QGIS Enhancement: AI tool use policy](https://github.com/qgis/QGIS-Enhancement-Proposals/blob/master/qep-408-ai-tool-policy.md) | No | - | - | - | -
 [qutip](https://qutip.org/) | [AI Tools Usage Policy](https://github.com/qutip/qutip/blob/master/CONTRIBUTING.md#ai-tools-usage-policy) | Yes | Yes | Yes | Yes | No AI contributions to "good first issues".
 [Redox OS](https://www.redox-os.org/) | [AI Policy](https://gitlab.redox-os.org/redox-os/redox/-/blob/master/CONTRIBUTING.md#ai-policy) | No | - | - | - | - |
 [Requests](https://requests.readthedocs.io/en/latest/) | [Generative AI/LLM Policy](https://github.com/psf/requests/blob/main/.github/AI_POLICY.md) | Yes | No | Yes | Yes | No "Co-authored-by:" with AI tools.
